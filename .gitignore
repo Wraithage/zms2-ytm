@@ -1,0 +1,19 @@
+# YouTube Music authentication cookies (never commit)
+cookies.txt
+*.cookies.txt
+
+# Python runtime artifacts
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

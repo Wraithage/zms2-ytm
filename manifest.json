@@ -1,0 +1,15 @@
+{
+  "service_id": "ytm",
+  "service_name": "YouTube Music",
+  "service_type": "on_demand",
+  "help_provider": "services.ytm.help_gen",
+  "branding": {
+    "emoji": "🔴",
+    "color": "FF0000"
+  },
+  "commands": {
+    "ytm": {
+      "description": "YouTube Music"
+    }
+  }
+}
