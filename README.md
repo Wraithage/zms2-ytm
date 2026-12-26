@@ -1,6 +1,6 @@
 # zms2-ytm
 
-YouTube Music on-demand service module for ZazzBot Music Suite 2.0 (ZMS2).
+YouTube Music on-demand service module for ZazzBot Music Suite 2 (ZMS2).
 
 Provides song search, direct video ID and URL playback, playlist unpacking, metadata resolution, and live 48 kHz PCM audio streaming via `ytmusicapi`, `yt-dlp`, and `ffmpeg`.
 
