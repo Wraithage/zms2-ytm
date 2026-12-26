@@ -41,7 +41,6 @@ YouTube may throttle or block unauthenticated requests with 403 or bot-check err
 
 - Export cookies from your own browser session into `services/ytm/cookies.txt`.
 - Restrict file permissions appropriately on your host.
-- Never commit `cookies.txt` to version control.
 
 ## Usage
 
